@@ -1,55 +1,66 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Quiz esame venatorio</title>
-  <link rel="stylesheet" href="./styles.css" />
-</head>
-<body>
-  <a class="skip-link" href="#main">Vai al contenuto</a>
-  <header class="topbar">
-    <div>
-      <h1>Quiz esame abilitazione venatoria</h1>
-      <p class="subtitle">25 quesiti, 30 minuti, massimo 5 errori.</p>
-    </div>
-    <div class="timer-wrap">
-      <span class="timer-label">Tempo residuo</span>
-      <div id="timer" class="timer" aria-live="polite">30:00</div>
-    </div>
-  </header>
-
-  <main id="main" class="container">
-    <section id="intro" class="panel active">
-      <h2>Avvio test</h2>
-      <p>Il quiz estrae casualmente le domande dal database JSON in base agli argomenti richiesti e rimescola l'ordine delle risposte a ogni tentativo.</p>
-      <ul class="rules">
-        <li>6 quesiti di legislazione venatoria.</li>
-        <li>4 quesiti di zoologia applicata alla caccia.</li>
-        <li>4 quesiti di armi e munizioni da caccia e relativa legislazione.</li>
-        <li>4 quesiti di ecologia e tutela dell'ambiente.</li>
-        <li>4 quesiti di pronto soccorso e comportamento di sicurezza nell'esercizio venatorio.</li>
-        <li>3 quesiti di norme per la caccia al cinghiale in braccata.</li>
-      </ul>
-      <button id="startBtn" class="btn btn-primary">Inizia il quiz</button>
-    </section>
-
-    <section id="quizPanel" class="panel hidden">
-      <div class="quiz-head">
-        <div id="progressText" class="progress-text">Domanda 1 di 25</div>
-        <button id="submitBtn" class="btn btn-secondary">Consegna</button>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz esame venatorio</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Vai al contenuto</a>
+    <header class="topbar">
+      <div>
+        <h1>Quiz esame abilitazione venatoria</h1>
+        <p class="subtitle">25 quesiti, 30 minuti, massimo 5 errori.</p>
       </div>
-      <form id="quizForm"></form>
-    </section>
+      <div class="timer-wrap">
+        <span class="timer-label">Tempo residuo</span>
+        <div id="timer" class="timer" aria-live="polite">30:00</div>
+      </div>
+    </header>
 
-    <section id="resultPanel" class="panel hidden">
-      <h2>Esito</h2>
-      <div id="summary" class="summary"></div>
-      <div id="review" class="review"></div>
-      <button id="restartBtn" class="btn btn-primary">Genera un nuovo quiz</button>
-    </section>
-  </main>
+    <main id="main" class="container">
+      <section id="intro" class="panel active">
+        <h2>Avvio test</h2>
+        <p>
+          Il quiz estrae casualmente le domande dal database JSON in base agli
+          argomenti richiesti e rimescola l'ordine delle risposte a ogni
+          tentativo.
+        </p>
+        <ul class="rules">
+          <li>6 quesiti di legislazione venatoria.</li>
+          <li>4 quesiti di zoologia applicata alla caccia.</li>
+          <li>
+            4 quesiti di armi e munizioni da caccia e relativa legislazione.
+          </li>
+          <li>4 quesiti di ecologia e tutela dell'ambiente.</li>
+          <li>
+            4 quesiti di pronto soccorso e comportamento di sicurezza
+            nell'esercizio venatorio.
+          </li>
+          <li>3 quesiti di norme per la caccia al cinghiale in braccata.</li>
+        </ul>
+        <button id="startBtn" class="btn btn-primary">Inizia il quiz</button>
+      </section>
 
-  <script src="./app.js" defer></script>
-</body>
+      <section id="quizPanel" class="panel hidden">
+        <div class="quiz-head">
+          <div id="progressText" class="progress-text">Domanda 1 di 25</div>
+          <button id="submitBtn" class="btn btn-secondary">Consegna</button>
+        </div>
+        <form id="quizForm"></form>
+      </section>
+
+      <section id="resultPanel" class="panel hidden">
+        <h2>Esito</h2>
+        <div id="summary" class="summary"></div>
+        <div id="review" class="review"></div>
+        <button id="restartBtn" class="btn btn-primary">
+          Genera un nuovo quiz
+        </button>
+      </section>
+    </main>
+
+    <script src="./app.js" defer></script>
+  </body>
 </html>

@@ -22,10 +22,7 @@
       "id": "leg-003",
       "question": "Per andare a caccia è obbligatorio essere assicurati per la responsabilità civile verso terzi?",
       "correct": "Sì",
-      "wrong": [
-        "No, è facoltativo",
-        "Sì, solo per determinate forme di caccia"
-      ]
+      "wrong": ["No, è facoltativo", "Sì, solo per determinate forme di caccia"]
     },
     {
       "id": "leg-004",
@@ -49,10 +46,7 @@
       "id": "leg-006",
       "question": "Da chi viene rilasciato il porto d'armi per uso caccia?",
       "correct": "Dal Questore",
-      "wrong": [
-        "Dal Sindaco",
-        "Dalla Provincia"
-      ]
+      "wrong": ["Dal Sindaco", "Dalla Provincia"]
     },
     {
       "id": "leg-007",
@@ -76,10 +70,7 @@
       "id": "leg-009",
       "question": "Qual'è l'ente che approva il calendario venatorio?",
       "correct": "La Regione",
-      "wrong": [
-        "Il Comune",
-        "L'Ambito Territoriale di Caccia (A.T.C.)"
-      ]
+      "wrong": ["Il Comune", "L'Ambito Territoriale di Caccia (A.T.C.)"]
     },
     {
       "id": "leg-010",
@@ -103,19 +94,13 @@
       "id": "leg-012",
       "question": "Chi rilascia l'attestato di abilitazione all'esercizio venatorio?",
       "correct": "La Regione",
-      "wrong": [
-        "Il Questore",
-        "Il Prefetto"
-      ]
+      "wrong": ["Il Questore", "Il Prefetto"]
     },
     {
       "id": "leg-013",
       "question": "Chi esercita la caccia in una Azienda faunistico- venatoria è obbligato a segnare la giornata sul tesserino regionale?",
       "correct": "Sì",
-      "wrong": [
-        "No",
-        "Sì, solo se uccide selvaggina stanziale"
-      ]
+      "wrong": ["No", "Sì, solo se uccide selvaggina stanziale"]
     },
     {
       "id": "leg-014",
@@ -157,37 +142,25 @@
       "id": "leg-018",
       "question": "Quando si può esercitare la caccia nelle giornate di martedì e venerdì?",
       "correct": "Mai",
-      "wrong": [
-        "Quando cadono in giornate festive",
-        "Sempre"
-      ]
+      "wrong": ["Quando cadono in giornate festive", "Sempre"]
     },
     {
       "id": "leg-019",
       "question": "Quale è l'età minima, richiesta dalla legge, per esercitare la caccia?",
       "correct": "18 anni",
-      "wrong": [
-        "16 anni",
-        "21 anni"
-      ]
+      "wrong": ["16 anni", "21 anni"]
     },
     {
       "id": "leg-020",
       "question": "Quale è la durata della licenza di porto di fucile per uso caccia?",
       "correct": "Cinque anni",
-      "wrong": [
-        "Dieci anni",
-        "Due anni"
-      ]
+      "wrong": ["Dieci anni", "Due anni"]
     },
     {
       "id": "leg-021",
       "question": "Per quanto tempo è valido il tesserino regionale per l'esercizio della caccia ?",
       "correct": "Per una stagione venatoria",
-      "wrong": [
-        "Per un anno solare",
-        "Per cinque anni, come il porto d'armi"
-      ]
+      "wrong": ["Per un anno solare", "Per cinque anni, come il porto d'armi"]
     },
     {
       "id": "leg-022",
@@ -211,10 +184,7 @@
       "id": "leg-024",
       "question": "La denuncia di possesso di un'arma da caccia a chi deve essere inoltrata?",
       "correct": "Alla Questura",
-      "wrong": [
-        "Alla Provincia",
-        "Alla Prefettura"
-      ]
+      "wrong": ["Alla Provincia", "Alla Prefettura"]
     },
     {
       "id": "leg-025",
@@ -238,10 +208,7 @@
       "id": "leg-027",
       "question": "Entro quanti giorni si deve esibire, agli organi di controllo, la licenza di porto di fucile per uso di caccia dimenticata a casa perchè la sanzione amministrativa applicata sia ridotta al minimo?",
       "correct": "Cinque giorni",
-      "wrong": [
-        "Tre giorni",
-        "Otto giorni"
-      ]
+      "wrong": ["Tre giorni", "Otto giorni"]
     },
     {
       "id": "leg-028",
@@ -256,10 +223,7 @@
       "id": "leg-029",
       "question": "Quale è il massimale minimo di assicurazione venatoria per danni a terzi?",
       "correct": "Euro 903.283",
-      "wrong": [
-        "Euro 516.457",
-        "Euro 154.937"
-      ]
+      "wrong": ["Euro 516.457", "Euro 154.937"]
     },
     {
       "id": "leg-030",
@@ -274,10 +238,7 @@
       "id": "leg-031",
       "question": "In un terreno rimboschito e tabellato chi può effettuare la caccia vagante?",
       "correct": "Nessuno",
-      "wrong": [
-        "Le guardie campestri",
-        "I cacciatori"
-      ]
+      "wrong": ["Le guardie campestri", "I cacciatori"]
     },
     {
       "id": "leg-032",
@@ -301,37 +262,25 @@
       "id": "leg-034",
       "question": "Di norma la caccia su terreno coperto in tutto o nella maggior parte da neve",
       "correct": "E' vietata",
-      "wrong": [
-        "E' consentita",
-        "E' ammessa solo per le specie predatrici"
-      ]
+      "wrong": ["E' consentita", "E' ammessa solo per le specie predatrici"]
     },
     {
       "id": "leg-035",
       "question": "Da quale distanza dai confini di zone di protezione della fauna (Zone di ripopolamento, Oasi di protezione, Centri pubblici di produzione) è ammesso l'esercizio venatorio da appostamento temporaneo?",
       "correct": "Da non meno di 100 metri",
-      "wrong": [
-        "Da non meno di 400 metri",
-        "Da non meno di 50 metri"
-      ]
+      "wrong": ["Da non meno di 400 metri", "Da non meno di 50 metri"]
     },
     {
       "id": "leg-036",
       "question": "In Toscana quanti capi di selvaggina stanziale può abbattere il cacciatore durante una giornata di caccia?",
       "correct": "Due capi",
-      "wrong": [
-        "Cinque capi",
-        "Quanti ne vuole"
-      ]
+      "wrong": ["Cinque capi", "Quanti ne vuole"]
     },
     {
       "id": "leg-037",
       "question": "Nelle Riserve naturali, è consentito l'esercizio venatorio?",
       "correct": "No",
-      "wrong": [
-        "Sì, ma solo con le limitazioni imposte dalla Regione",
-        "Sì"
-      ]
+      "wrong": ["Sì, ma solo con le limitazioni imposte dalla Regione", "Sì"]
     },
     {
       "id": "leg-038",
@@ -346,10 +295,7 @@
       "id": "leg-039",
       "question": "Per quali specie selvatiche, soprattutto, sono istituite le Zone di ripopolamento e cattura?",
       "correct": "Per le specie stanziali",
-      "wrong": [
-        "Per le specie migratorie",
-        "Per i Palmipedi e i Trampolieri"
-      ]
+      "wrong": ["Per le specie migratorie", "Per i Palmipedi e i Trampolieri"]
     },
     {
       "id": "leg-040",
@@ -382,28 +328,19 @@
       "id": "leg-043",
       "question": "Quanto deve essere alta la recinzione di un Fondo chiuso?",
       "correct": "almeno 1,20 metri",
-      "wrong": [
-        "almeno 1,50 metri",
-        "almeno 1,80 metri"
-      ]
+      "wrong": ["almeno 1,50 metri", "almeno 1,80 metri"]
     },
     {
       "id": "leg-044",
       "question": "In Toscana per quali delle seguenti specie c'è il limite di abbattimento giornaliero di un capo?",
       "correct": "La lepre",
-      "wrong": [
-        "Il beccaccino",
-        "Il colombaccio"
-      ]
+      "wrong": ["Il beccaccino", "Il colombaccio"]
     },
     {
       "id": "leg-045",
       "question": "A che distanza dai confini di una Zona di ripopolamento si può effettuare la caccia vagante?",
       "correct": "Zero metri sparando nella direzione opposta",
-      "wrong": [
-        "50 metri",
-        "100 metri"
-      ]
+      "wrong": ["50 metri", "100 metri"]
     },
     {
       "id": "leg-046",
@@ -427,10 +364,7 @@
       "id": "leg-048",
       "question": "Dovendo attraversare una Zona di ripopolamento e cattura, come si deve comportare il cacciatore riguardo al fucile?",
       "correct": "Lo scarica e lo ripone nel fodero, oppure lo smonta",
-      "wrong": [
-        "Lo ripone nel fodero",
-        "Lo scarica"
-      ]
+      "wrong": ["Lo ripone nel fodero", "Lo scarica"]
     },
     {
       "id": "leg-049",
@@ -490,10 +424,7 @@
       "id": "leg-055",
       "question": "Per la L. 157/92 è consentita la cattura di uccelli migratori da utilizzare come richiami vivi?",
       "correct": "Solo in impianti della cui autorizzazione siano titolari le Regioni",
-      "wrong": [
-        "No, mai",
-        "Si, sempre"
-      ]
+      "wrong": ["No, mai", "Si, sempre"]
     },
     {
       "id": "leg-056",
@@ -508,10 +439,7 @@
       "id": "leg-057",
       "question": "Come deve essere tenuto il fucile per recarsi all'appostamento fisso o temporaneo di caccia nel periodo in cui è vietata la caccia vagante?",
       "correct": "Scarico ed in custodia",
-      "wrong": [
-        "In sicura",
-        "Scarico"
-      ]
+      "wrong": ["In sicura", "Scarico"]
     },
     {
       "id": "leg-058",
@@ -526,19 +454,13 @@
       "id": "leg-059",
       "question": "Si possono impiantare appostamenti di caccia sui territori indicati come valichi montani?",
       "correct": "No, mai",
-      "wrong": [
-        "Sì",
-        "Sì, ma solo se da appostamento temporaneo"
-      ]
+      "wrong": ["Sì", "Sì, ma solo se da appostamento temporaneo"]
     },
     {
       "id": "leg-060",
       "question": "E' sempre consentito l'addestramento dei cani da caccia sul territorio dell'A.T.C.",
       "correct": "No, solo in determinati periodi",
-      "wrong": [
-        "Sì, sempre",
-        "No, mai"
-      ]
+      "wrong": ["Sì, sempre", "No, mai"]
     },
     {
       "id": "leg-061",
@@ -562,64 +484,43 @@
       "id": "leg-063",
       "question": "In quale mese è consentita la posta alla beccaccia",
       "correct": "Mai",
-      "wrong": [
-        "Nel mese di ottobre",
-        "Nel mese di novembre"
-      ]
+      "wrong": ["Nel mese di ottobre", "Nel mese di novembre"]
     },
     {
       "id": "leg-064",
       "question": "Quale dei seguenti mezzi è consentito per la caccia?",
       "correct": "Arco",
-      "wrong": [
-        "Vischio",
-        "Balestra"
-      ]
+      "wrong": ["Vischio", "Balestra"]
     },
     {
       "id": "leg-065",
       "question": "Chi abbatte selvaggina migratoria in una Azienda faunistico venatoria, è tenuto a segnarla sul tesserino regionale?",
       "correct": "Sì",
-      "wrong": [
-        "No",
-        "Sì, ma solo la Beccaccia"
-      ]
+      "wrong": ["No", "Sì, ma solo la Beccaccia"]
     },
     {
       "id": "leg-066",
       "question": "Come è considerata la tordela?",
       "correct": "Specie non cacciabile",
-      "wrong": [
-        "Specie particolarmente protetta",
-        "Specie cacciabile"
-      ]
+      "wrong": ["Specie particolarmente protetta", "Specie cacciabile"]
     },
     {
       "id": "leg-067",
       "question": "Quale distanza deve esserci tra due appostamenti temporanei ?",
       "correct": "80 metri",
-      "wrong": [
-        "40 metri",
-        "150 metri"
-      ]
+      "wrong": ["40 metri", "150 metri"]
     },
     {
       "id": "leg-068",
       "question": "Secondo la legge 157/1992 quale delle seguenti specie si caccia dalla terza domenica di settembre al 31 gennaio?",
       "correct": "Colombaccio",
-      "wrong": [
-        "Merlo",
-        "Lepre"
-      ]
+      "wrong": ["Merlo", "Lepre"]
     },
     {
       "id": "leg-069",
       "question": "Secondo la legge 157/1992 quale delle seguenti specie si caccia dalla terza domenica di settembre al 31 gennaio?",
       "correct": "Gazza",
-      "wrong": [
-        "Pernice rossa",
-        "Passero"
-      ]
+      "wrong": ["Pernice rossa", "Passero"]
     },
     {
       "id": "leg-070",
@@ -643,10 +544,7 @@
       "id": "leg-072",
       "question": "A quale distanza minima da pubblica via un cacciatore può vagare con fucile carico?",
       "correct": "50 metri",
-      "wrong": [
-        "100 metri",
-        "150 metri"
-      ]
+      "wrong": ["100 metri", "150 metri"]
     },
     {
       "id": "leg-073",
@@ -661,28 +559,19 @@
       "id": "leg-074",
       "question": "Ai sensi della L. 157/92, su di un autoveicolo l'arma deve essere trasportata:",
       "correct": "scarica ed in custodia",
-      "wrong": [
-        "scarica",
-        "in custodia"
-      ]
+      "wrong": ["scarica", "in custodia"]
     },
     {
       "id": "leg-075",
       "question": "In Toscana gli appostamenti fissi per la caccia al colombaccio con richiami vivi quale distanza minima devono avere tra di loro?",
       "correct": "Metri 700 riducibili fino a m. 350 dal Piano faunistico venatorio regionale",
-      "wrong": [
-        "Metri 400",
-        "Metri 200"
-      ]
+      "wrong": ["Metri 400", "Metri 200"]
     },
     {
       "id": "leg-076",
       "question": "Il cacciatore può depositare un capo di selvaggina stanziale, ad esempio in automobile, e dopo riprendere l'attività venatoria?",
       "correct": "Sì, con apposita annotazione sul tesserino",
-      "wrong": [
-        "Sì",
-        "No"
-      ]
+      "wrong": ["Sì", "No"]
     },
     {
       "id": "leg-077",
@@ -697,19 +586,13 @@
       "id": "leg-078",
       "question": "Quante persone possono cacciare a rastrello?",
       "correct": "Non più di tre",
-      "wrong": [
-        "Non più di due",
-        "Non più di quattro"
-      ]
+      "wrong": ["Non più di due", "Non più di quattro"]
     },
     {
       "id": "leg-079",
       "question": "E' possibile addestrare i cani nelle Zone di ripopolamento e cattura?",
       "correct": "No, mai",
-      "wrong": [
-        "Sì, dopo le catture",
-        "Sì, col consenso della Regione"
-      ]
+      "wrong": ["Sì, dopo le catture", "Sì, col consenso della Regione"]
     },
     {
       "id": "leg-080",
@@ -724,10 +607,7 @@
       "id": "leg-081",
       "question": "A quale distanza minima si può sparare avendo alle spalle una strada comunale?",
       "correct": "A non meno di 50 metri",
-      "wrong": [
-        "A non meno di 100 metri",
-        "A non meno di 150 metri"
-      ]
+      "wrong": ["A non meno di 100 metri", "A non meno di 150 metri"]
     },
     {
       "id": "leg-082",
@@ -760,28 +640,19 @@
       "id": "leg-085",
       "question": "Vagare col fucile in spalla è ritenuto cacciare, dalla legge?",
       "correct": "Sì, anche se il fucile è scarico e le cartucce sono riposte nell'apposita custodia",
-      "wrong": [
-        "No",
-        "Sì, ma solo se si ha il colpo in canna"
-      ]
+      "wrong": ["No", "Sì, ma solo se si ha il colpo in canna"]
     },
     {
       "id": "leg-086",
       "question": "E' possibile esercitare la caccia negli specchi d'acqua ove venga esercitata l'industria della pesca o piscicoltura?",
       "correct": "No, purché la zona sia tabellata",
-      "wrong": [
-        "Sì",
-        "No, in ogni caso"
-      ]
+      "wrong": ["Sì", "No, in ogni caso"]
     },
     {
       "id": "leg-087",
       "question": "Quali sono i mezzi di caccia consentiti?",
       "correct": "Il fucile, l'arco ed il falco",
-      "wrong": [
-        "Solo il fucile",
-        "Il fucile, le reti e la balestra"
-      ]
+      "wrong": ["Solo il fucile", "Il fucile, le reti e la balestra"]
     },
     {
       "id": "leg-088",
@@ -796,10 +667,7 @@
       "id": "leg-089",
       "question": "Nell'esercizio venatorio si possono usare i richiami vivi accecati?",
       "correct": "No",
-      "wrong": [
-        "Sì, solo la Civetta",
-        "Sì, nella caccia da appostamento fisso"
-      ]
+      "wrong": ["Sì, solo la Civetta", "Sì, nella caccia da appostamento fisso"]
     },
     {
       "id": "leg-090",
@@ -823,10 +691,7 @@
       "id": "leg-092",
       "question": "L'abbattimento di selvaggina per caso fortuito o per forza maggiore costituisce atto di caccia?",
       "correct": "No",
-      "wrong": [
-        "Sì, sempre",
-        "Sì, quando la persona è un cacciatore"
-      ]
+      "wrong": ["Sì, sempre", "Sì, quando la persona è un cacciatore"]
     },
     {
       "id": "leg-093",
@@ -841,19 +706,13 @@
       "id": "leg-094",
       "question": "A quale distanza minima è consentito sparare in direzione di case di civile abitazione con fucile a canna liscia con munizione spezzata?",
       "correct": "A non meno di 150 metri",
-      "wrong": [
-        "A non meno di 100 metri",
-        "A non meno di 300 metri"
-      ]
+      "wrong": ["A non meno di 100 metri", "A non meno di 300 metri"]
     },
     {
       "id": "leg-095",
       "question": "Da quale distanza minima è permesso lo sparo con fucile a canna rigata verso un recinto di bestiame?",
       "correct": "Da una distanza corrispondente una volta e mezzo la gittata massima dell'arma",
-      "wrong": [
-        "Da 100 metri",
-        "Da 150 metri"
-      ]
+      "wrong": ["Da 100 metri", "Da 150 metri"]
     },
     {
       "id": "leg-096",
@@ -886,10 +745,7 @@
       "id": "leg-099",
       "question": "Che sanzione è prevista per chi non esegue le prescritte annotazioni sul tesserino regionale?",
       "correct": "Una sanzione amministrativa",
-      "wrong": [
-        "La revoca della licenza",
-        "La sospensione della licenza"
-      ]
+      "wrong": ["La revoca della licenza", "La sospensione della licenza"]
     },
     {
       "id": "leg-100",
@@ -904,10 +760,7 @@
       "id": "leg-101",
       "question": "Quanti esemplari di richiami vivi può usare un singolo cacciatore durante l'esercizio venatorio da appostamento?",
       "correct": "Dipende dalla forma di caccia scelta dal cacciatore",
-      "wrong": [
-        "Quindici",
-        "Quaranta"
-      ]
+      "wrong": ["Quindici", "Quaranta"]
     },
     {
       "id": "leg-102",
@@ -922,19 +775,13 @@
       "id": "leg-103",
       "question": "E' consentita la caccia notturna alla Lepre?",
       "correct": "Mai",
-      "wrong": [
-        "Sempre",
-        "Solo se autorizzata dalla Regione"
-      ]
+      "wrong": ["Sempre", "Solo se autorizzata dalla Regione"]
     },
     {
       "id": "leg-104",
       "question": "Chi viene in possesso di uova o di piccoli nati, a quale autorità deve darne avviso?",
       "correct": "Alla Regione",
-      "wrong": [
-        "Alle Associazioni venatorie",
-        "Al Comune"
-      ]
+      "wrong": ["Alle Associazioni venatorie", "Al Comune"]
     },
     {
       "id": "leg-105",
@@ -967,19 +814,13 @@
       "id": "leg-108",
       "question": "In Toscana quanti capi di selvaggina migratoria si può abbattere in una giornata di caccia?",
       "correct": "20",
-      "wrong": [
-        "10",
-        "25"
-      ]
+      "wrong": ["10", "25"]
     },
     {
       "id": "leg-109",
       "question": "E' consentito cacciare negli stagni o paludi in tutto o in parte coperti di ghiaccio?",
       "correct": "No, mai",
-      "wrong": [
-        "Sì",
-        "Sì, solo al proprietario dello stagno"
-      ]
+      "wrong": ["Sì", "Sì, solo al proprietario dello stagno"]
     },
     {
       "id": "leg-110",
@@ -994,19 +835,13 @@
       "id": "leg-111",
       "question": "Quale è la distanza minima da mantenere dai posti di lavoro durante l'esercizio venatorio?",
       "correct": "100 metri",
-      "wrong": [
-        "150 metri",
-        "200 metri"
-      ]
+      "wrong": ["150 metri", "200 metri"]
     },
     {
       "id": "leg-112",
       "question": "Quale è la distanza minima da mantenere dalle vie ferroviarie durante l'esercizio venatorio?",
       "correct": "50 metri",
-      "wrong": [
-        "100 metri",
-        "150 metri"
-      ]
+      "wrong": ["100 metri", "150 metri"]
     },
     {
       "id": "leg-113",
@@ -1057,10 +892,7 @@
       "id": "leg-118",
       "question": "E' consentito detenere trappole per la cattura di fauna selvatica?",
       "correct": "Sì, solo da parte di persone nominativamente autorizzate dalla Regione",
-      "wrong": [
-        "No, è vietato",
-        "Sì, poiché non esistono norme al riguardo"
-      ]
+      "wrong": ["No, è vietato", "Sì, poiché non esistono norme al riguardo"]
     },
     {
       "id": "leg-119",
@@ -1075,19 +907,13 @@
       "id": "leg-120",
       "question": "Di quale delle seguenti specie di uccelli non è consentita la cattura e la cessione ai fini di richiamo vivo?",
       "correct": "Starna",
-      "wrong": [
-        "Pavoncella",
-        "Cesena"
-      ]
+      "wrong": ["Pavoncella", "Cesena"]
     },
     {
       "id": "leg-121",
       "question": "Le sanzioni previste dalla legge in materia di caccia sono di natura:",
       "correct": "Amministrativa e penale",
-      "wrong": [
-        "Amministrativa",
-        "Penale"
-      ]
+      "wrong": ["Amministrativa", "Penale"]
     },
     {
       "id": "leg-122",
@@ -1102,19 +928,13 @@
       "id": "leg-123",
       "question": "Quale è l'autorità competente a sospendere e revocare la licenza di porto di fucile per uso caccia?",
       "correct": "Il Questore",
-      "wrong": [
-        "Il Prefetto",
-        "La Regione"
-      ]
+      "wrong": ["Il Prefetto", "La Regione"]
     },
     {
       "id": "leg-124",
       "question": "Quale delle seguenti specie di selvaggina è cacciabile dal 1° settembre al 10 marzo?",
       "correct": "Nessuna",
-      "wrong": [
-        "Codone",
-        "Tordo bottaccio"
-      ]
+      "wrong": ["Codone", "Tordo bottaccio"]
     },
     {
       "id": "leg-125",
@@ -1129,37 +949,25 @@
       "id": "leg-126",
       "question": "Quale delle seguenti specie è particolarmente protetta?",
       "correct": "Camoscio d'Abruzzo",
-      "wrong": [
-        "Cervo",
-        "Capriolo"
-      ]
+      "wrong": ["Cervo", "Capriolo"]
     },
     {
       "id": "leg-127",
       "question": "Il gallo cedrone è specie",
       "correct": "Non cacciabile",
-      "wrong": [
-        "Particolarmente protetta",
-        "Cacciabile"
-      ]
+      "wrong": ["Particolarmente protetta", "Cacciabile"]
     },
     {
       "id": "leg-128",
       "question": "La Cappellaccia è specie",
       "correct": "Non cacciabile",
-      "wrong": [
-        "Cacciabile",
-        "Particolarmente protetta"
-      ]
+      "wrong": ["Cacciabile", "Particolarmente protetta"]
     },
     {
       "id": "leg-129",
       "question": "La nutria",
       "correct": "Non fa parte della fauna selvatica",
-      "wrong": [
-        "E' specie cacciabile",
-        "E' specie non cacciabile"
-      ]
+      "wrong": ["E' specie cacciabile", "E' specie non cacciabile"]
     },
     {
       "id": "leg-130",
@@ -1192,28 +1000,19 @@
       "id": "leg-133",
       "question": "Chi ha competenza ad emanare leggi in materia di caccia?",
       "correct": "Lo Stato e le Regioni",
-      "wrong": [
-        "Il Comune",
-        "La Provincia"
-      ]
+      "wrong": ["Il Comune", "La Provincia"]
     },
     {
       "id": "leg-134",
       "question": "Se si utilizzano i fari abbaglianti di un automezzo per individuare e successivamente abbattere un capo di selvaggina, si commette infrazione?",
       "correct": "Sì, perché i fari sono un mezzo non consentito",
-      "wrong": [
-        "No, perchè serve per individuarlo meglio",
-        "No"
-      ]
+      "wrong": ["No, perchè serve per individuarlo meglio", "No"]
     },
     {
       "id": "leg-135",
       "question": "Come è considerato il Lupo dalla legge nazionale?",
       "correct": "Specie particolarmente protetta",
-      "wrong": [
-        "Animale nocivo",
-        "Specie protetta"
-      ]
+      "wrong": ["Animale nocivo", "Specie protetta"]
     },
     {
       "id": "leg-136",
@@ -1237,10 +1036,7 @@
       "id": "leg-138",
       "question": "In Toscana quando deve essere presentata la domanda alla Regione per un nuovo appostamento fisso di caccia?",
       "correct": "Dal 1 al 31 marzo",
-      "wrong": [
-        "Dal 1 al 30 maggio",
-        "Durante tutto l'anno"
-      ]
+      "wrong": ["Dal 1 al 30 maggio", "Durante tutto l'anno"]
     },
     {
       "id": "leg-139",
@@ -1255,10 +1051,7 @@
       "id": "leg-140",
       "question": "A quale distanza da un appostamento fisso per palmipedi e trampolieri si può costruire un appostamento temporaneo",
       "correct": "A 200 metri",
-      "wrong": [
-        "A 1000 metri",
-        "A 100 metri"
-      ]
+      "wrong": ["A 1000 metri", "A 100 metri"]
     },
     {
       "id": "leg-141",
@@ -1302,10 +1095,7 @@
       "id": "zoo-004",
       "question": "Come si riconosce una quaglia da una starna pur vivendo entrambe nello stesso ambiente?",
       "correct": "La quaglia è più piccola",
-      "wrong": [
-        "La quaglia è più grossa",
-        "La quaglia è più scura"
-      ]
+      "wrong": ["La quaglia è più grossa", "La quaglia è più scura"]
     },
     {
       "id": "zoo-005",
@@ -1338,10 +1128,7 @@
       "id": "zoo-008",
       "question": "Che particolarità hanno le corna dei Cervidi?",
       "correct": "Sono caduche e ramificate o palmate",
-      "wrong": [
-        "Sono perenni e lisce",
-        "Sono perenni"
-      ]
+      "wrong": ["Sono perenni e lisce", "Sono perenni"]
     },
     {
       "id": "zoo-009",
@@ -1356,10 +1143,7 @@
       "id": "zoo-010",
       "question": "La Pernice bianca è fauna stanziale?",
       "correct": "E' stanziale delle Alpi",
-      "wrong": [
-        "E' migratoria",
-        "E' stanziale delle isole"
-      ]
+      "wrong": ["E' migratoria", "E' stanziale delle isole"]
     },
     {
       "id": "zoo-011",
@@ -1374,28 +1158,19 @@
       "id": "zoo-012",
       "question": "Quale è l'ambiente naturale dei Cervidi?",
       "correct": "Boschi d'alto fusto con radure; macchie più o meno folte, con o senza sottobosco",
-      "wrong": [
-        "Pianure alberate e coltivate",
-        "Alte montagne rocciose"
-      ]
+      "wrong": ["Pianure alberate e coltivate", "Alte montagne rocciose"]
     },
     {
       "id": "zoo-013",
       "question": "Quale è l'ambiente naturale del Coniglio selvatico?",
       "correct": "Luoghi asciutti, sabbiosi e sassosi",
-      "wrong": [
-        "Fossi e campi coltivati ed arati",
-        "Grandi boschi di altura"
-      ]
+      "wrong": ["Fossi e campi coltivati ed arati", "Grandi boschi di altura"]
     },
     {
       "id": "zoo-014",
       "question": "Quale è l'ambiente naturale della Lepre?",
       "correct": "Vive nei terreni coltivati, specialmente nei prati e pascoli permanenti; è presente nei campi di cereali e nei boschi aperti",
-      "wrong": [
-        "Vive solo in collina",
-        "Vive solo in pianura"
-      ]
+      "wrong": ["Vive solo in collina", "Vive solo in pianura"]
     },
     {
       "id": "zoo-015",
@@ -1410,10 +1185,7 @@
       "id": "zoo-016",
       "question": "Quale è l'ambiente naturale del Cervo?",
       "correct": "Boschi aperti",
-      "wrong": [
-        "Zone rocciose collinari",
-        "Fitti boschi di alta montagna"
-      ]
+      "wrong": ["Zone rocciose collinari", "Fitti boschi di alta montagna"]
     },
     {
       "id": "zoo-017",
@@ -1428,10 +1200,7 @@
       "id": "zoo-018",
       "question": "Quale è l'ambiente naturale del Capriolo?",
       "correct": "Zone boscate ricche di radure e di arbusteti",
-      "wrong": [
-        "Zone di montagna a pascolo",
-        "Zone di pianura coltivate"
-      ]
+      "wrong": ["Zone di montagna a pascolo", "Zone di pianura coltivate"]
     },
     {
       "id": "zoo-019",
@@ -1446,10 +1215,7 @@
       "id": "zoo-020",
       "question": "Quale è l'ambiente naturale dell'Alzavola?",
       "correct": "Stagni, paludi, torbiere, estuari.",
-      "wrong": [
-        "Coste salmastre",
-        "Fiumi"
-      ]
+      "wrong": ["Coste salmastre", "Fiumi"]
     },
     {
       "id": "zoo-021",
@@ -1482,10 +1248,7 @@
       "id": "zoo-024",
       "question": "Quale è l'ambiente naturale del Beccaccino?",
       "correct": "Paludi, risaie, marcite, prati allagati",
-      "wrong": [
-        "Stagni e fiumi",
-        "Lagune salmastre e laghi"
-      ]
+      "wrong": ["Stagni e fiumi", "Lagune salmastre e laghi"]
     },
     {
       "id": "zoo-025",
@@ -1626,10 +1389,7 @@
       "id": "zoo-040",
       "question": "Quale è l'ambiente naturale della Gallinella d'acqua?",
       "correct": "Rive di stagni, laghi, fiumi, canali e praterie umide",
-      "wrong": [
-        "Boschi alternati a stagni",
-        "Rive del mare"
-      ]
+      "wrong": ["Boschi alternati a stagni", "Rive del mare"]
     },
     {
       "id": "zoo-041",
@@ -1644,10 +1404,7 @@
       "id": "zoo-042",
       "question": "Quali di queste specie appartiene alla famiglia dei bovidi?",
       "correct": "Camoscio",
-      "wrong": [
-        "Capriolo",
-        "Cinghiale"
-      ]
+      "wrong": ["Capriolo", "Cinghiale"]
     },
     {
       "id": "zoo-043",
@@ -1680,10 +1437,7 @@
       "id": "zoo-046",
       "question": "Tutti gli animali selvatici sono essenziali per il mantenimento dell'equilibrio naturale?",
       "correct": "Si",
-      "wrong": [
-        "No",
-        "Si, se non sono dannosi"
-      ]
+      "wrong": ["No", "Si, se non sono dannosi"]
     },
     {
       "id": "zoo-047",
@@ -1698,19 +1452,13 @@
       "id": "zoo-048",
       "question": "Il Fagiano è un selvatico che è sempre stato presente nelle nostre zone?",
       "correct": "No, è di orgine orientale",
-      "wrong": [
-        "Sì",
-        "No, proviene dalle zone nordiche europee"
-      ]
+      "wrong": ["Sì", "No, proviene dalle zone nordiche europee"]
     },
     {
       "id": "zoo-049",
       "question": "Le anatre selvatiche sono nella maggior parte uccelli migratori?",
       "correct": "Sì",
-      "wrong": [
-        "No, sono uccelli erratici",
-        "No, sono stanziali"
-      ]
+      "wrong": ["No, sono uccelli erratici", "No, sono stanziali"]
     },
     {
       "id": "zoo-050",
@@ -1770,19 +1518,13 @@
       "id": "zoo-056",
       "question": "La Lepre vive in pianura o soltanto in collina e montagna?",
       "correct": "Si trova sia in pianura che in collina e montagna",
-      "wrong": [
-        "Vive solo in colline alberate",
-        "Vive solo in pianure incolte"
-      ]
+      "wrong": ["Vive solo in colline alberate", "Vive solo in pianure incolte"]
     },
     {
       "id": "zoo-057",
       "question": "Il Coniglio selvatico si può accoppiare con la Lepre?",
       "correct": "No, sono due specie diverse",
-      "wrong": [
-        "Sì, in primavera",
-        "Sì, di frequente"
-      ]
+      "wrong": ["Sì, in primavera", "Sì, di frequente"]
     },
     {
       "id": "zoo-058",
@@ -1842,10 +1584,7 @@
       "id": "zoo-064",
       "question": "In che mese si ha il passo principale della beccaccia?",
       "correct": "Novembre",
-      "wrong": [
-        "Agosto",
-        "Febbraio"
-      ]
+      "wrong": ["Agosto", "Febbraio"]
     },
     {
       "id": "zoo-065",
@@ -1914,10 +1653,7 @@
       "id": "zoo-072",
       "question": "Quali di queste specie appartiene alla famiglia dei cervidi?",
       "correct": "Daino",
-      "wrong": [
-        "Camoscio",
-        "Muflone"
-      ]
+      "wrong": ["Camoscio", "Muflone"]
     },
     {
       "id": "zoo-073",
@@ -1932,10 +1668,7 @@
       "id": "zoo-074",
       "question": "La Marmotta si trova sugli Appennini, o soltanto sulle Alpi?",
       "correct": "E' presente, oltre che sulle Alpi, anche negli Appennini",
-      "wrong": [
-        "E' specie soltanto alpina",
-        "E' specie soltanto appenninica"
-      ]
+      "wrong": ["E' specie soltanto alpina", "E' specie soltanto appenninica"]
     },
     {
       "id": "zoo-075",
@@ -1959,19 +1692,13 @@
       "id": "zoo-077",
       "question": "Il capriolo appartiene all'ordine :",
       "correct": "Degli ungulati",
-      "wrong": [
-        "Dei lagomorfi",
-        "Dei carnivori"
-      ]
+      "wrong": ["Dei lagomorfi", "Dei carnivori"]
     },
     {
       "id": "zoo-078",
       "question": "In quali degli animali sottoelencati le corna sono presenti in entrambi i sessi?",
       "correct": "Camoscio",
-      "wrong": [
-        "Daino",
-        "Cervo"
-      ]
+      "wrong": ["Daino", "Cervo"]
     },
     {
       "id": "zoo-079",
@@ -1995,19 +1722,13 @@
       "id": "zoo-081",
       "question": "Dove vive normalmente la coturnice?",
       "correct": "Montagna",
-      "wrong": [
-        "Pianura",
-        "Collina"
-      ]
+      "wrong": ["Pianura", "Collina"]
     },
     {
       "id": "zoo-082",
       "question": "in quali ambienti vivono solitamente gli ungulati?",
       "correct": "Ambienti boschivi",
-      "wrong": [
-        "Ambienti umidi",
-        "Ambienti aridi"
-      ]
+      "wrong": ["Ambienti umidi", "Ambienti aridi"]
     },
     {
       "id": "zoo-083",
@@ -2105,19 +1826,13 @@
       "id": "arm-002",
       "question": "Nelle armi rigate, dove è punzonato il calibro?",
       "correct": "Sulla canna",
-      "wrong": [
-        "Sul cilindro",
-        "Sull'otturatore"
-      ]
+      "wrong": ["Sul cilindro", "Sull'otturatore"]
     },
     {
       "id": "arm-003",
       "question": "Sono legali le armi da caccia prive dei punzoni del B.N.P. (Banco Nazionale di Prova)?",
       "correct": "No",
-      "wrong": [
-        "Sì, purché di marche note",
-        "Sì"
-      ]
+      "wrong": ["Sì, purché di marche note", "Sì"]
     },
     {
       "id": "arm-004",
@@ -2132,28 +1847,19 @@
       "id": "arm-005",
       "question": "Quali dei seguenti calibri ha una minore dimensione di rosata?",
       "correct": "Calibro 32",
-      "wrong": [
-        "Calibro 20",
-        "Calibro 12"
-      ]
+      "wrong": ["Calibro 20", "Calibro 12"]
     },
     {
       "id": "arm-006",
       "question": "Come è anche comunemente chiamato il fucile a canna liscia a due canne giustapposte?",
       "correct": "Doppietta",
-      "wrong": [
-        "Sovrapposto",
-        "Bicanna"
-      ]
+      "wrong": ["Sovrapposto", "Bicanna"]
     },
     {
       "id": "arm-007",
       "question": "Con quali dei seguenti pallini il fucile calibro 12 permette una maggiore gittata?",
       "correct": "N. 2",
-      "wrong": [
-        "N. 7",
-        "N. 11"
-      ]
+      "wrong": ["N. 7", "N. 11"]
     },
     {
       "id": "arm-008",
@@ -2177,91 +1883,61 @@
       "id": "arm-010",
       "question": "Quando si pulisce e lubrifica un'arma, affinché sia sempre efficiente?",
       "correct": "Ogni qualvolta la si è usata",
-      "wrong": [
-        "Una volta all'anno",
-        "Una volta al mese"
-      ]
+      "wrong": ["Una volta all'anno", "Una volta al mese"]
     },
     {
       "id": "arm-011",
       "question": "Una doppietta a cani esterni, in quali condizioni è in \"sicura\"?",
       "correct": "Con i cani abbassati (in riposo)",
-      "wrong": [
-        "Con la sicura inserita",
-        "Mai"
-      ]
+      "wrong": ["Con la sicura inserita", "Mai"]
     },
     {
       "id": "arm-012",
       "question": "A cosa servono gli strozzatori intercambiabili?",
       "correct": "A variare la densità della rosata",
-      "wrong": [
-        "A variare il calibro delle canne",
-        "Ad aumentare la gittata"
-      ]
+      "wrong": ["A variare il calibro delle canne", "Ad aumentare la gittata"]
     },
     {
       "id": "arm-013",
       "question": "Si può puntare un'arma in direzione delle persone?",
       "correct": "Mai",
-      "wrong": [
-        "Solo se è certamente scarica",
-        "Solo se è in sicura"
-      ]
+      "wrong": ["Solo se è certamente scarica", "Solo se è in sicura"]
     },
     {
       "id": "arm-014",
       "question": "Durante una pausa di caccia, come deve essere depositata l'arma?",
       "correct": "Scarica, con otturatore ovvero canne aperte",
-      "wrong": [
-        "In sicura",
-        "Carica, ma in disparte"
-      ]
+      "wrong": ["In sicura", "Carica, ma in disparte"]
     },
     {
       "id": "arm-015",
       "question": "Secondo la legge 157/92, quanti colpi può al massimo contenere il caricatore di un fucile semiautomatico a canna liscia?",
       "correct": "Due",
-      "wrong": [
-        "Tre",
-        "Cinque"
-      ]
+      "wrong": ["Tre", "Cinque"]
     },
     {
       "id": "arm-016",
       "question": "In quale parte della cartuccia è scritto il calibro?",
       "correct": "Sul fondello",
-      "wrong": [
-        "Sulla chiusura",
-        "Sul bossolo"
-      ]
+      "wrong": ["Sulla chiusura", "Sul bossolo"]
     },
     {
       "id": "arm-017",
       "question": "Dove si misura la \"strozzatura\" in un fucile da caccia?",
       "correct": "Nella parte terminale della canna (volata)",
-      "wrong": [
-        "Nella camera di scoppio",
-        "A metà canna"
-      ]
+      "wrong": ["Nella camera di scoppio", "A metà canna"]
     },
     {
       "id": "arm-018",
       "question": "In un fucile a cani interni, qual è l'elemento che arma i percussori ?",
       "correct": "L'astina",
-      "wrong": [
-        "La chiave di apertura dell'arma",
-        "La bindella"
-      ]
+      "wrong": ["La chiave di apertura dell'arma", "La bindella"]
     },
     {
       "id": "arm-019",
       "question": "Come si chiama la parte del fucile posteriore alla canna?",
       "correct": "Culatta",
-      "wrong": [
-        "Mirino",
-        "Bindella"
-      ]
+      "wrong": ["Mirino", "Bindella"]
     },
     {
       "id": "arm-020",
@@ -2276,10 +1952,7 @@
       "id": "arm-021",
       "question": "Come si chiama la parte anteriore della canna?",
       "correct": "Volata",
-      "wrong": [
-        "Bascula",
-        "Bindella"
-      ]
+      "wrong": ["Bascula", "Bindella"]
     },
     {
       "id": "arm-022",
@@ -2312,10 +1985,7 @@
       "id": "arm-025",
       "question": "Quante cartucce a munizione spezzata è consentito detenere senza denuncia, ai sensi dell'art. 26 della legge 18/04/75, n. 110?",
       "correct": "Non più di 1000 cartucce",
-      "wrong": [
-        "Non più di 100 cartucce",
-        "Non più di 500 cartucce"
-      ]
+      "wrong": ["Non più di 100 cartucce", "Non più di 500 cartucce"]
     },
     {
       "id": "arm-026",
@@ -2339,19 +2009,13 @@
       "id": "arm-028",
       "question": "E' consentito, al titolare di licenza di caccia, trasportare un'arma a caccia chiusa?",
       "correct": "Solo per giustificato motivo",
-      "wrong": [
-        "Sì",
-        "No"
-      ]
+      "wrong": ["Sì", "No"]
     },
     {
       "id": "arm-029",
       "question": "In quali circostanze il cacciatore deve consentire il controllo di armi e munizioni, a funzionari ed agenti di Pubblica Sicurezza?",
       "correct": "In qualunque momento",
-      "wrong": [
-        "Nel luogo di detenzione",
-        "In campagna"
-      ]
+      "wrong": ["Nel luogo di detenzione", "In campagna"]
     },
     {
       "id": "arm-030",
@@ -2375,10 +2039,7 @@
       "id": "arm-032",
       "question": "Si può usare durante l'esercizio venatorio un fucile semiautomatico con caricatore, contenente non più di due cartucce?",
       "correct": "Sì",
-      "wrong": [
-        "No",
-        "Sì, purché si abbia l'autorizzazione della Regione"
-      ]
+      "wrong": ["No", "Sì, purché si abbia l'autorizzazione della Regione"]
     },
     {
       "id": "arm-033",
@@ -2402,10 +2063,7 @@
       "id": "arm-035",
       "question": "Quale dei seguenti fucili ad anima liscia è consentito per la caccia?",
       "correct": "Calibro 16",
-      "wrong": [
-        "Calibro 4",
-        "Calibro 10"
-      ]
+      "wrong": ["Calibro 4", "Calibro 10"]
     },
     {
       "id": "arm-036",
@@ -2438,19 +2096,13 @@
       "id": "arm-039",
       "question": "Quali sono le lunghezze normali delle cartucce calibro 12?",
       "correct": "Da 65 mm a 70 mm",
-      "wrong": [
-        "Da 35 mm a 40 mm",
-        "Da 45 mm a 50 mm"
-      ]
+      "wrong": ["Da 35 mm a 40 mm", "Da 45 mm a 50 mm"]
     },
     {
       "id": "arm-040",
       "question": "Quanto può essere lunga la canna in un fucile da caccia ad anima liscia?",
       "correct": "Da 45 a oltre 80 cm",
-      "wrong": [
-        "Da 56 a 93 cm",
-        "Da 49 a meno di 71 cm"
-      ]
+      "wrong": ["Da 56 a 93 cm", "Da 49 a meno di 71 cm"]
     },
     {
       "id": "arm-041",
@@ -2465,19 +2117,13 @@
       "id": "arm-042",
       "question": "Dove sono alloggiati i congegni di percussione e di scatto in un sovrapposto o in una doppietta?",
       "correct": "Nella bascula",
-      "wrong": [
-        "Nella canna e nell'asta",
-        "Nel calcio"
-      ]
+      "wrong": ["Nella canna e nell'asta", "Nel calcio"]
     },
     {
       "id": "arm-043",
       "question": "A che cosa serve la capsula (o innesco) in una cartuccia?",
       "correct": "Ad accendere la polvere",
-      "wrong": [
-        "A proteggere il piombo",
-        "A proteggere la polvere"
-      ]
+      "wrong": ["A proteggere il piombo", "A proteggere la polvere"]
     },
     {
       "id": "arm-044",
@@ -2501,37 +2147,25 @@
       "id": "arm-046",
       "question": "Come si chiama la parte della canna di un fucile che contiene la cartuccia?",
       "correct": "Camera di scoppio",
-      "wrong": [
-        "Strozzatura",
-        "Serbatoio o bocca"
-      ]
+      "wrong": ["Strozzatura", "Serbatoio o bocca"]
     },
     {
       "id": "arm-047",
       "question": "Cosa si fa di una cartuccia inesplosa, perché gonfia di umidità?",
       "correct": "La si conserva e poi la si scarica",
-      "wrong": [
-        "La si abbandona sul terreno",
-        "La si conserva per asciugarla"
-      ]
+      "wrong": ["La si abbandona sul terreno", "La si conserva per asciugarla"]
     },
     {
       "id": "arm-048",
       "question": "Si può usare, a caccia, un fucile ad avancarica?",
       "correct": "Sì, purché di calibro consentito",
-      "wrong": [
-        "No",
-        "Soltanto in certi casi"
-      ]
+      "wrong": ["No", "Soltanto in certi casi"]
     },
     {
       "id": "arm-049",
       "question": "Quale è la lunghezza minima della camera di scoppio, nei fucili calibro 12?",
       "correct": "65 mm",
-      "wrong": [
-        "70 mm",
-        "76 mm"
-      ]
+      "wrong": ["70 mm", "76 mm"]
     },
     {
       "id": "arm-050",
@@ -2555,55 +2189,37 @@
       "id": "arm-052",
       "question": "A che cosa serve la strozzatura delle canne?",
       "correct": "A concentrare la rosata",
-      "wrong": [
-        "Ad aumentare la portata",
-        "A diminuire il rinculo"
-      ]
+      "wrong": ["Ad aumentare la portata", "A diminuire il rinculo"]
     },
     {
       "id": "arm-053",
       "question": "Come è l'andamento delle rigature, all'interno della canna di una carabina?",
       "correct": "Elicoidale",
-      "wrong": [
-        "A spirale",
-        "Retto"
-      ]
+      "wrong": ["A spirale", "Retto"]
     },
     {
       "id": "arm-054",
       "question": "Che cosa occorre per l'acquisto di cartucce a palla?",
       "correct": "Il porto d'armi o il nulla osta della Questura",
-      "wrong": [
-        "L'età di 25 anni",
-        "L'età di 18 anni"
-      ]
+      "wrong": ["L'età di 25 anni", "L'età di 18 anni"]
     },
     {
       "id": "arm-055",
       "question": "Quale fenomeno si può verificare con l'uso di cartucce aventi il bossolo più corto della camera di scoppio, nel fucile ad anima liscia?",
       "correct": "Maggior dispersione della rosata",
-      "wrong": [
-        "Maggior rinculo",
-        "Scoppio della canna"
-      ]
+      "wrong": ["Maggior rinculo", "Scoppio della canna"]
     },
     {
       "id": "arm-056",
       "question": "Quale fenomeno si può verificare con l'uso di cartucce con bossolo più lungo della camera di scoppio, nel fucile a canna liscia?",
       "correct": "Scoppio della canna",
-      "wrong": [
-        "Maggior dispersione della rosata",
-        "Minor rinculo"
-      ]
+      "wrong": ["Maggior dispersione della rosata", "Minor rinculo"]
     },
     {
       "id": "arm-057",
       "question": "Per recarsi all'estero per una battuta di caccia esportando le proprie armi, a chi si rivolge specifica istanza?",
       "correct": "Alla Questura",
-      "wrong": [
-        "Al Comando Carabinieri",
-        "Al Servizio caccia della Regione"
-      ]
+      "wrong": ["Al Comando Carabinieri", "Al Servizio caccia della Regione"]
     },
     {
       "id": "arm-058",
@@ -2636,10 +2252,7 @@
       "id": "arm-061",
       "question": "Quale dei seguenti calibri ad anima liscia è ammesso per l'esercizio venatorio?",
       "correct": "Calibro 20",
-      "wrong": [
-        "Calibro 10",
-        "Calibro 4"
-      ]
+      "wrong": ["Calibro 10", "Calibro 4"]
     },
     {
       "id": "arm-062",
@@ -2654,37 +2267,25 @@
       "id": "arm-063",
       "question": "Cacciando la Lepre, quale numero di pallini è meglio usare?",
       "correct": "N. 5",
-      "wrong": [
-        "N. 10",
-        "N. 12"
-      ]
+      "wrong": ["N. 10", "N. 12"]
     },
     {
       "id": "arm-064",
       "question": "Quali pallini hanno diametro maggiore?",
       "correct": "Pallini n. 0",
-      "wrong": [
-        "Pallini n. 8",
-        "Pallini n. 2"
-      ]
+      "wrong": ["Pallini n. 8", "Pallini n. 2"]
     },
     {
       "id": "arm-065",
       "question": "Quali pallini hanno diametro minore?",
       "correct": "Pallini n. 11",
-      "wrong": [
-        "Pallini n. 9",
-        "Pallini n. 3"
-      ]
+      "wrong": ["Pallini n. 9", "Pallini n. 3"]
     },
     {
       "id": "arm-066",
       "question": "Qual' è il calibro massimo consentito per le armi da caccia a canna liscia in Italia?",
       "correct": "Calibro 12",
-      "wrong": [
-        "Calibro 36",
-        "Calibro 8"
-      ]
+      "wrong": ["Calibro 36", "Calibro 8"]
     },
     {
       "id": "arm-067",
@@ -2717,28 +2318,19 @@
       "id": "arm-070",
       "question": "E' consentito dalla legge l'uso venatorio di armi del calibro \"8 x 57JS\"?",
       "correct": "Sì",
-      "wrong": [
-        "No",
-        "Soltanto all'estero"
-      ]
+      "wrong": ["No", "Soltanto all'estero"]
     },
     {
       "id": "arm-071",
       "question": "E' consentito dalle leggi vigenti l'uso del fucile a canne sovrapposte rigate?",
       "correct": "Sì",
-      "wrong": [
-        "No",
-        "Sì, ma con alcune limitazioni"
-      ]
+      "wrong": ["No", "Sì, ma con alcune limitazioni"]
     },
     {
       "id": "arm-072",
       "question": "Come devono essere gli \"scatti\" in un fucile da caccia?",
       "correct": "Mai troppo sensibili",
-      "wrong": [
-        "Sensibilissimi",
-        "Molto rigidi"
-      ]
+      "wrong": ["Sensibilissimi", "Molto rigidi"]
     },
     {
       "id": "arm-073",
@@ -2753,10 +2345,7 @@
       "id": "arm-074",
       "question": "L'asta è detta anche...",
       "correct": "sottomano",
-      "wrong": [
-        "bascula",
-        "culatta"
-      ]
+      "wrong": ["bascula", "culatta"]
     },
     {
       "id": "arm-075",
@@ -2789,28 +2378,19 @@
       "id": "arm-078",
       "question": "Il peso di una palla unica per calibro 12 è circa di:",
       "correct": "25-40 grammi",
-      "wrong": [
-        "65-70 grammi",
-        "10-15 grammi"
-      ]
+      "wrong": ["65-70 grammi", "10-15 grammi"]
     },
     {
       "id": "arm-079",
       "question": "Come sono in genere definiti i fucili a due canne rigate?",
       "correct": "Express",
-      "wrong": [
-        "Billing",
-        "Drilling"
-      ]
+      "wrong": ["Billing", "Drilling"]
     },
     {
       "id": "arm-080",
       "question": "Come è chiamato un fucile a una canna liscia e una rigata?",
       "correct": "Billing",
-      "wrong": [
-        "express",
-        "Drilling"
-      ]
+      "wrong": ["express", "Drilling"]
     },
     {
       "id": "arm-081",
@@ -2843,37 +2423,25 @@
       "id": "arm-084",
       "question": "La distanza di sicurezza, sparando con una carabina a canna rigata che abbia una gittata di 2000 metri, è:",
       "correct": "3000 metri",
-      "wrong": [
-        "5000 metri",
-        "4000 metri"
-      ]
+      "wrong": ["5000 metri", "4000 metri"]
     },
     {
       "id": "arm-085",
       "question": "La distanza di sicurezza, sparando con una carabina a canna rigata che abbia una gittata di 3000 metri, è:",
       "correct": "4500 metri",
-      "wrong": [
-        "4000 metri",
-        "3500 metri"
-      ]
+      "wrong": ["4000 metri", "3500 metri"]
     },
     {
       "id": "arm-086",
       "question": "La distanza di sicurezza, sparando con una carabina a canna rigata, si calcola solamente conoscendone:",
       "correct": "la gittata",
-      "wrong": [
-        "il calibro",
-        "la lunghezza della canna"
-      ]
+      "wrong": ["il calibro", "la lunghezza della canna"]
     },
     {
       "id": "arm-087",
       "question": "La distanza di sicurezza, sparando con un fucile da caccia, si calcola sempre conoscendo:",
       "correct": "la gittata",
-      "wrong": [
-        "il calibro",
-        "la lunghezza della canna"
-      ]
+      "wrong": ["il calibro", "la lunghezza della canna"]
     },
     {
       "id": "arm-088",
@@ -2897,19 +2465,13 @@
       "id": "arm-090",
       "question": "In una cartuccia calibro 12 a munizione spezzata, a contatto con l'innesco ci deve essere:",
       "correct": "la polvere",
-      "wrong": [
-        "la borra",
-        "il cartoncino"
-      ]
+      "wrong": ["la borra", "il cartoncino"]
     },
     {
       "id": "arm-091",
       "question": "In una cartuccia calibro \"12 Magnum\", la carica di piombo utilizzata è di...",
       "correct": "46-53 grammi",
-      "wrong": [
-        "70-75 grammi",
-        "32-34 grammi"
-      ]
+      "wrong": ["70-75 grammi", "32-34 grammi"]
     },
     {
       "id": "arm-092",
@@ -2933,19 +2495,13 @@
       "id": "arm-094",
       "question": "Dopo aver cacciato in una \"macchia\" con passaggi difficili, è opportuno...",
       "correct": "controllare le canne del fucile",
-      "wrong": [
-        "lubrificare l'arma",
-        "fare prove di tiro"
-      ]
+      "wrong": ["lubrificare l'arma", "fare prove di tiro"]
     },
     {
       "id": "arm-095",
       "question": "Quando si sosta o si deve saltare un fosso, è necessario...",
       "correct": "scaricare l'arma",
-      "wrong": [
-        "portare l'arma appoggiata alla spalla",
-        "abbassare l'arma"
-      ]
+      "wrong": ["portare l'arma appoggiata alla spalla", "abbassare l'arma"]
     }
   ],
   "ecologia_tutela_ambiente": [
@@ -2953,19 +2509,13 @@
       "id": "eco-001",
       "question": "Quando può essere dannosa la caccia nelle colture erbacee?",
       "correct": "Dalla semina al raccolto",
-      "wrong": [
-        "Mai",
-        "Solo al momento della maturazione del prodotto"
-      ]
+      "wrong": ["Mai", "Solo al momento della maturazione del prodotto"]
     },
     {
       "id": "eco-002",
       "question": "Quali specie fra gli uccelli predatori sono sicuramente dannose per l'ambiente?",
       "correct": "Nessuna",
-      "wrong": [
-        "Tutte",
-        "Solo le Gazze e le Cornacchie"
-      ]
+      "wrong": ["Tutte", "Solo le Gazze e le Cornacchie"]
     },
     {
       "id": "eco-003",
@@ -2998,55 +2548,37 @@
       "id": "eco-006",
       "question": "Un terreno con acque dolci stagnanti, poco profonde e ricoperto da vegetazione subacquea o emergente e'?",
       "correct": "una palude",
-      "wrong": [
-        "una laguna",
-        "una marcita"
-      ]
+      "wrong": ["una laguna", "una marcita"]
     },
     {
       "id": "eco-007",
       "question": "La fauna selvatica è tutelata dalle leggi italiane nell'interesse ...",
       "correct": "della collettività",
-      "wrong": [
-        "dei cacciatori",
-        "degli agricoltori"
-      ]
+      "wrong": ["dei cacciatori", "degli agricoltori"]
     },
     {
       "id": "eco-008",
       "question": "L'attività venatoria nei prati permanenti e pascoli naturali quando può essere dannosa?",
       "correct": "Dal momento della ripresa vegetativa fino allo sfalcio",
-      "wrong": [
-        "Sempre",
-        "Mai"
-      ]
+      "wrong": ["Sempre", "Mai"]
     },
     {
       "id": "eco-009",
       "question": "Gli uccelli insettivori agli effetti delle colture agrarie sono:",
       "correct": "Utili",
-      "wrong": [
-        "Dannosi",
-        "Indifferenti"
-      ]
+      "wrong": ["Dannosi", "Indifferenti"]
     },
     {
       "id": "eco-010",
       "question": "Quali sostanze arrecano più danno alla selvaggina?",
       "correct": "I diserbanti chimici",
-      "wrong": [
-        "I concimi organici",
-        "I rifiuti solidi urbani"
-      ]
+      "wrong": ["I concimi organici", "I rifiuti solidi urbani"]
     },
     {
       "id": "eco-011",
       "question": "E' consentito nei frutteti specializzati tabellati l'esercizio venatorio?",
       "correct": "solo da appostamento fisso a seguito del consenso del proprietario e del conduttore del fondo",
-      "wrong": [
-        "sempre",
-        "solo da appostamento temporaneo"
-      ]
+      "wrong": ["sempre", "solo da appostamento temporaneo"]
     },
     {
       "id": "eco-012",
@@ -3115,19 +2647,13 @@
       "id": "eco-019",
       "question": "Gli antiparassitari quando sono particolarmente dannosi alla selvaggina?",
       "correct": "Quando sono impiegati irrazionalmente",
-      "wrong": [
-        "Mai",
-        "Sempre, non dovrebbero mai essere utilizzati"
-      ]
+      "wrong": ["Mai", "Sempre, non dovrebbero mai essere utilizzati"]
     },
     {
       "id": "eco-020",
       "question": "La selvaggina può vivere indifferentemente in qualsiasi ambiente?",
       "correct": "No, ha bisogno di un ambiente favorevole",
-      "wrong": [
-        "Si",
-        "Non ha nessuna importanza perchè si adatta ovunque"
-      ]
+      "wrong": ["Si", "Non ha nessuna importanza perchè si adatta ovunque"]
     },
     {
       "id": "eco-021",
@@ -3142,10 +2668,7 @@
       "id": "eco-022",
       "question": "Volendo effettuare un ripopolamento con starne, quale ambiente sceglieremo per le immissioni?",
       "correct": "Zone di collina coltivata a grano e a prato",
-      "wrong": [
-        "Collina abbandonata",
-        "Boschi di pianura o di montagna"
-      ]
+      "wrong": ["Collina abbandonata", "Boschi di pianura o di montagna"]
     },
     {
       "id": "eco-023",
@@ -3178,10 +2701,7 @@
       "id": "eco-026",
       "question": "Per favorire l'irradiamento e il mantenimento della lepre quali colture è consigliabile vengano instaurate in un territorio?",
       "correct": "Cerealicolo - foraggere",
-      "wrong": [
-        "Olivicole",
-        "Vitivinicole"
-      ]
+      "wrong": ["Olivicole", "Vitivinicole"]
     },
     {
       "id": "eco-027",
@@ -3196,10 +2716,7 @@
       "id": "eco-028",
       "question": "Nei terreni adibiti ad orti, coltivazioni floreali o vivai può essere esercitata la caccia vagante?",
       "correct": "Si, solo se non vi sono apposite tabelle di divieto",
-      "wrong": [
-        "No, mai",
-        "Si, sempre"
-      ]
+      "wrong": ["No, mai", "Si, sempre"]
     },
     {
       "id": "eco-029",
@@ -3223,10 +2740,7 @@
       "id": "eco-031",
       "question": "Quale distanza minima si deve rispettare nello sparare in direzione delle serre con una munizione spezzata?",
       "correct": "150 metri",
-      "wrong": [
-        "100 metri",
-        "50 metri"
-      ]
+      "wrong": ["100 metri", "50 metri"]
     },
     {
       "id": "eco-032",
@@ -3277,28 +2791,19 @@
       "id": "eco-037",
       "question": "Che cosa è un Fondo chiuso?",
       "correct": "Un appezzamento di terreno precluso alla caccia ai sensi di legge a tutela della proprietà",
-      "wrong": [
-        "Una riserva di caccia",
-        "Un allevamento di selvaggina"
-      ]
+      "wrong": ["Una riserva di caccia", "Un allevamento di selvaggina"]
     },
     {
       "id": "eco-038",
       "question": "Quando un vigneto è in attualità di coltivazione?",
       "correct": "Dalla emissione delle gemme alla vendemmia",
-      "wrong": [
-        "Sempre",
-        "Dalla fioritura alla potatura"
-      ]
+      "wrong": ["Sempre", "Dalla fioritura alla potatura"]
     },
     {
       "id": "eco-039",
       "question": "Quando un campo di erba medica da seme è in attualità di coltivazione?",
       "correct": "Dall'impianto al raccolto",
-      "wrong": [
-        "Dopo la fioritura",
-        "Dopo il primo sfalcio"
-      ]
+      "wrong": ["Dopo la fioritura", "Dopo il primo sfalcio"]
     },
     {
       "id": "eco-040",
@@ -3331,37 +2836,25 @@
       "id": "eco-043",
       "question": "Perché la legge proibisce l'uso di sostanze tossiche per la riduzione numerica di animali, anche quando questi sono dannosi?",
       "correct": "Perché le sostanze tossiche sono strumenti non selettivi nonché capaci di produrre inquinamenti ambientali",
-      "wrong": [
-        "Per scopi umanitari",
-        "Per motivi scientifici"
-      ]
+      "wrong": ["Per scopi umanitari", "Per motivi scientifici"]
     },
     {
       "id": "eco-044",
       "question": "Chi individua i territori vocati per la gestione degli ungulati?",
       "correct": "La Regione",
-      "wrong": [
-        "Le Provincie",
-        "Il Comitato di Gestione degli ATC"
-      ]
+      "wrong": ["Le Provincie", "Il Comitato di Gestione degli ATC"]
     },
     {
       "id": "eco-045",
       "question": "Chi provvede in Toscana al controllo delle specie di selvaggina che, moltiplicandosi eccessivamente, arrecano danni alle colture agricole?",
       "correct": "La Regione",
-      "wrong": [
-        "La Provincia",
-        "Il Comune"
-      ]
+      "wrong": ["La Provincia", "Il Comune"]
     },
     {
       "id": "eco-046",
       "question": "La difesa delle produzioni agricole dalla selvaggina da chi deve essere attuata?",
       "correct": "In genere dal proprietario per quanto riguarda i metodi dissuasivi e dalla Regione per quanto riguarda le attività di controllo",
-      "wrong": [
-        "Dal proprietario",
-        "Dal cacciatore"
-      ]
+      "wrong": ["Dal proprietario", "Dal cacciatore"]
     },
     {
       "id": "eco-047",
@@ -3376,10 +2869,7 @@
       "id": "eco-048",
       "question": "Nel caso che alcune specie selvatiche, moltiplicandosi eccessivamente, arrechino gravi danni all'agricoltura, possono essere abbattute?",
       "correct": "Sì, ma con le autorizzazioni del caso.",
-      "wrong": [
-        "Sì",
-        "No"
-      ]
+      "wrong": ["Sì", "No"]
     },
     {
       "id": "eco-049",
@@ -3466,10 +2956,7 @@
       "id": "eco-058",
       "question": "Gli ungulati sono dannosi al bosco?",
       "correct": "Quando sono in numero eccessivo",
-      "wrong": [
-        "Sempre a causa delle loro abitudini alimentari",
-        "Mai"
-      ]
+      "wrong": ["Sempre a causa delle loro abitudini alimentari", "Mai"]
     }
   ],
   "pronto_soccorso_sicurezza": [
@@ -3477,28 +2964,19 @@
       "id": "ps-001",
       "question": "Una ferita ha più possibilità di infezione tetanica quando:",
       "correct": "è contaminata da terra",
-      "wrong": [
-        "è causata da arma da fuoco",
-        "è contaminata da acqua"
-      ]
+      "wrong": ["è causata da arma da fuoco", "è contaminata da acqua"]
     },
     {
       "id": "ps-002",
       "question": "In caso di ferita a rischio di contaminazione tetanica, cosa si deve fare per prestare il primo soccorso?",
       "correct": "Detergere la ferita",
-      "wrong": [
-        "Inniettare il siero antitetanico",
-        "Tamponare la ferita"
-      ]
+      "wrong": ["Inniettare il siero antitetanico", "Tamponare la ferita"]
     },
     {
       "id": "ps-003",
       "question": "Il dolore più tipico dell'infarto cardiaco è:",
       "correct": "al centro del torace ed al braccio sinistro",
-      "wrong": [
-        "a sinistra sul cuore",
-        "tra le scapole"
-      ]
+      "wrong": ["a sinistra sul cuore", "tra le scapole"]
     },
     {
       "id": "ps-004",
@@ -3522,28 +3000,19 @@
       "id": "ps-006",
       "question": "In caso di frattura all'avambraccio, dobbiamo immobilizzare:",
       "correct": "dal polso e al gomito",
-      "wrong": [
-        "il polso",
-        "il gomito"
-      ]
+      "wrong": ["il polso", "il gomito"]
     },
     {
       "id": "ps-007",
       "question": "Se dopo un grave trauma cranico abbiamo emorragia dall'orecchio o dal naso, dobbiamo:",
       "correct": "lasciare fuoriuscire il sangue",
-      "wrong": [
-        "tamponare",
-        "pulire e disinfettare"
-      ]
+      "wrong": ["tamponare", "pulire e disinfettare"]
     },
     {
       "id": "ps-008",
       "question": "In caso di puntura di insetto, la complicanza immediata più grave è:",
       "correct": "la reazione allergica",
-      "wrong": [
-        "l'infezione",
-        "l'emorragia"
-      ]
+      "wrong": ["l'infezione", "l'emorragia"]
     },
     {
       "id": "ps-009",
@@ -3567,10 +3036,7 @@
       "id": "ps-011",
       "question": "Per una corretta respirazione artificiale, la testa deve essere:",
       "correct": "inclinata all'indietro",
-      "wrong": [
-        "con il mento che tocca il torace",
-        "di lato"
-      ]
+      "wrong": ["con il mento che tocca il torace", "di lato"]
     },
     {
       "id": "ps-012",
@@ -3585,10 +3051,7 @@
       "id": "ps-013",
       "question": "Nel caso del classico svenimento (lipotimia), poniamo il soggetto:",
       "correct": "sdraiato a gambe sollevate",
-      "wrong": [
-        "seduto",
-        "sdraiato a gambe aperte"
-      ]
+      "wrong": ["seduto", "sdraiato a gambe aperte"]
     },
     {
       "id": "ps-014",
@@ -3603,28 +3066,19 @@
       "id": "ps-015",
       "question": "In caso di lussazione dobbiamo:",
       "correct": "immobilizzare l'arto",
-      "wrong": [
-        "ridurla al più presto",
-        "fasciarlo strettamente"
-      ]
+      "wrong": ["ridurla al più presto", "fasciarlo strettamente"]
     },
     {
       "id": "ps-016",
       "question": "Nella medicazione di una ferita, la garza deve essere fissata con cerotto:",
       "correct": "su tutto il contorno",
-      "wrong": [
-        "a croce",
-        "a monte e a valle"
-      ]
+      "wrong": ["a croce", "a monte e a valle"]
     },
     {
       "id": "ps-017",
       "question": "Se una ferita è causata da una scheggia di vario tipo ed è ancora conficcata, dobbiamo:",
       "correct": "medicare, fasciare, lasciandola dov'è e ospedalizzare al più presto",
-      "wrong": [
-        "estrarla al più presto",
-        "estrarla e tamponare"
-      ]
+      "wrong": ["estrarla al più presto", "estrarla e tamponare"]
     },
     {
       "id": "ps-018",
@@ -3639,10 +3093,7 @@
       "id": "ps-019",
       "question": "Il trasporto in auto di un infortunato deve essere effettuato:",
       "correct": "solo se l'infortunio è lieve",
-      "wrong": [
-        "sempre e stando seduto immobile",
-        "comunque, ma velocemente"
-      ]
+      "wrong": ["sempre e stando seduto immobile", "comunque, ma velocemente"]
     },
     {
       "id": "ps-020",
@@ -3666,28 +3117,19 @@
       "id": "ps-022",
       "question": "L'assideramento vero e proprio inizia quando la temperatura corporea scende al disotto di",
       "correct": "32° C",
-      "wrong": [
-        "35°C",
-        "20°C"
-      ]
+      "wrong": ["35°C", "20°C"]
     },
     {
       "id": "ps-023",
       "question": "Per prevenire il congelamento si deve:",
       "correct": "portare indumenti caldi e sovrapposti",
-      "wrong": [
-        "stare immobili",
-        "portare indumenti con lacci stretti"
-      ]
+      "wrong": ["stare immobili", "portare indumenti con lacci stretti"]
     },
     {
       "id": "ps-024",
       "question": "In caso di ustione di secondo grado in presenza di bolle, dobbiamo:",
       "correct": "non toccarle",
-      "wrong": [
-        "forarle e fare uscire il liquido",
-        "tagliarle e asportarle"
-      ]
+      "wrong": ["forarle e fare uscire il liquido", "tagliarle e asportarle"]
     },
     {
       "id": "ps-025",
@@ -3711,10 +3153,7 @@
       "id": "ps-027",
       "question": "Dove si effettua il massaggio cardiaco",
       "correct": "sulla metà inferiore dello sterno",
-      "wrong": [
-        "sulle coste",
-        "sulla parte sinistra del torace"
-      ]
+      "wrong": ["sulle coste", "sulla parte sinistra del torace"]
     },
     {
       "id": "ps-028",
@@ -3729,10 +3168,7 @@
       "id": "ps-029",
       "question": "Qual' è il sintomo caratteristico di un possibile arresto cardio circolatorio?",
       "correct": "dolore al petto",
-      "wrong": [
-        "colorito roseo",
-        "lentezza nei movimenti"
-      ]
+      "wrong": ["colorito roseo", "lentezza nei movimenti"]
     },
     {
       "id": "ps-030",
@@ -3747,19 +3183,13 @@
       "id": "ps-031",
       "question": "La sete intensa può essere sintomo di:",
       "correct": "colpo di calore",
-      "wrong": [
-        "colpo di sole",
-        "assideramento"
-      ]
+      "wrong": ["colpo di sole", "assideramento"]
     },
     {
       "id": "ps-032",
       "question": "Nel colpo di calore la cute è:",
       "correct": "arrossata, asciutta e calda",
-      "wrong": [
-        "pallida, sudorante e fredda",
-        "arrossata, sudorante e fredda"
-      ]
+      "wrong": ["pallida, sudorante e fredda", "arrossata, sudorante e fredda"]
     },
     {
       "id": "ps-033",
@@ -3774,10 +3204,7 @@
       "id": "ps-034",
       "question": "Che sintomi dà il morso di vipera?",
       "correct": "Immediato intenso dolore locale",
-      "wrong": [
-        "Svenimento dopo 15 minuti",
-        "Delirio dopo 1 ora"
-      ]
+      "wrong": ["Svenimento dopo 15 minuti", "Delirio dopo 1 ora"]
     },
     {
       "id": "ps-035",
@@ -3828,10 +3255,7 @@
       "id": "ps-040",
       "question": "Come si riconosce la vipera?",
       "correct": "dalla testa triangolare e dalla pupilla verticale",
-      "wrong": [
-        "dalla testa oblinga",
-        "dalla coda lunga e fusiforme"
-      ]
+      "wrong": ["dalla testa oblinga", "dalla coda lunga e fusiforme"]
     },
     {
       "id": "ps-041",
@@ -3855,10 +3279,7 @@
       "id": "ps-043",
       "question": "Un soggetto in arresto cardio circolatorio presenta",
       "correct": "assenza di polso carotideo",
-      "wrong": [
-        "assenza di respirazione",
-        "stato confusionale"
-      ]
+      "wrong": ["assenza di respirazione", "stato confusionale"]
     },
     {
       "id": "ps-044",
@@ -3891,10 +3312,7 @@
       "id": "ps-047",
       "question": "In caso di shock il polso è:",
       "correct": "debole e accellerato",
-      "wrong": [
-        "ampio e accelerato",
-        "debole e lento"
-      ]
+      "wrong": ["ampio e accelerato", "debole e lento"]
     },
     {
       "id": "ps-048",
@@ -3918,10 +3336,7 @@
       "id": "ps-050",
       "question": "Il soggetto in arresto cardiaco è da considerarsi:",
       "correct": "incosciente, senza respiro e senza polso",
-      "wrong": [
-        "morto",
-        "incosciente"
-      ]
+      "wrong": ["morto", "incosciente"]
     }
   ],
   "cinghiale_braccata": [
@@ -3929,19 +3344,13 @@
       "id": "cin-001",
       "question": "Quale tipo di munizione può essere usata per la caccia al cinghiale?",
       "correct": "Intera",
-      "wrong": [
-        "Spezzata",
-        "Possono essere usate entrambe le munizioni"
-      ]
+      "wrong": ["Spezzata", "Possono essere usate entrambe le munizioni"]
     },
     {
       "id": "cin-002",
       "question": "Durante la caccia la cinghiale a quale distanza minima è consentito sparare in direzione di una strada comunale?",
       "correct": "Una volta e mezzo la gittata dell'arma",
-      "wrong": [
-        "a 150 metri",
-        "a 1.000 metri"
-      ]
+      "wrong": ["a 150 metri", "a 1.000 metri"]
     },
     {
       "id": "cin-003",
@@ -3956,10 +3365,7 @@
       "id": "cin-004",
       "question": "Fino a quale età il giovane cinghiale mantiene le caratteristiche strisce longitudinali chiare e brune?",
       "correct": "Fino a circa quattro mesi",
-      "wrong": [
-        "Fino a un anno",
-        "Fino a nove mesi"
-      ]
+      "wrong": ["Fino a un anno", "Fino a nove mesi"]
     },
     {
       "id": "cin-005",
@@ -3992,28 +3398,19 @@
       "id": "cin-008",
       "question": "Quant'è l'angolo di tiro anteriore e posteriore, nella caccia al cinghiale in battuta, per il cacciatore alla posta?",
       "correct": "90°",
-      "wrong": [
-        "180°",
-        "360°"
-      ]
+      "wrong": ["180°", "360°"]
     },
     {
       "id": "cin-009",
       "question": "I pascoli risultano danneggiati dai cinghiali perché?",
       "correct": "Distruggono le erbe rimuovendo il terreno per ricercare radici e altro",
-      "wrong": [
-        "Mangiano l'erba",
-        "Calpestano e sporcano le erbe"
-      ]
+      "wrong": ["Mangiano l'erba", "Calpestano e sporcano le erbe"]
     },
     {
       "id": "cin-010",
       "question": "Da che cosa è rappresentato il trofeo del cinghiale?",
       "correct": "Dalle difese e dalle coti",
-      "wrong": [
-        "Dai denti incisivi",
-        "Dalla mandibola"
-      ]
+      "wrong": ["Dai denti incisivi", "Dalla mandibola"]
     },
     {
       "id": "cin-011",
@@ -4037,19 +3434,13 @@
       "id": "cin-013",
       "question": "Quando il cinghiale supera la capacità portante di un ecosistema si ha:",
       "correct": "Compromissione dell'equilibrio ecologico della zona",
-      "wrong": [
-        "Forte diminuzione della specie",
-        "Più possibilità di caccia"
-      ]
+      "wrong": ["Forte diminuzione della specie", "Più possibilità di caccia"]
     },
     {
       "id": "cin-014",
       "question": "Durante la battuta al cinghiale il cacciatore alla posta può portare cartucce caricate con munizione spezzata?",
       "correct": "No",
-      "wrong": [
-        "Si",
-        "Si, per sparare alla volpe"
-      ]
+      "wrong": ["Si", "Si, per sparare alla volpe"]
     },
     {
       "id": "cin-015",
@@ -4064,10 +3455,7 @@
       "id": "cin-016",
       "question": "Come si definisce la classe di età nel cinghiale?",
       "correct": "Dalla sequenza dell'eruzione dei denti e dalla loro usura",
-      "wrong": [
-        "Dal peso corporeo",
-        "Dalla lunghezza delle zanne"
-      ]
+      "wrong": ["Dal peso corporeo", "Dalla lunghezza delle zanne"]
     },
     {
       "id": "cin-017",
@@ -4082,10 +3470,7 @@
       "id": "cin-018",
       "question": "Il proprietario di un fondo chiuso può autorizzare la caccia al suo interno?",
       "correct": "No",
-      "wrong": [
-        "Si",
-        "Solo al cinghiale"
-      ]
+      "wrong": ["Si", "Solo al cinghiale"]
     },
     {
       "id": "cin-019",
@@ -4109,19 +3494,13 @@
       "id": "cin-021",
       "question": "Qual è l'ambiente naturale del Cinghiale?",
       "correct": "Foreste con fitto sottobosco e con vicinanza di campi e radure",
-      "wrong": [
-        "Pianure a coltura intensiva",
-        "Basse colline coltivate"
-      ]
+      "wrong": ["Pianure a coltura intensiva", "Basse colline coltivate"]
     },
     {
       "id": "cin-022",
       "question": "Che tipo di canna ad anima liscia è consigliata per la caccia al Cinghiale?",
       "correct": "Canna corta e cilindrica",
-      "wrong": [
-        "Canna lunga e strozzata",
-        "Canna lunga e mediamente strozzata"
-      ]
+      "wrong": ["Canna lunga e strozzata", "Canna lunga e mediamente strozzata"]
     },
     {
       "id": "cin-023",
@@ -4136,10 +3515,7 @@
       "id": "cin-024",
       "question": "Il cinghiale è un animale onnivoro perché:",
       "correct": "Mangia ogni genere di alimento",
-      "wrong": [
-        "E' un ruminante",
-        "E' poligastrico"
-      ]
+      "wrong": ["E' un ruminante", "E' poligastrico"]
     }
   ]
 }
